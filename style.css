@@ -1,0 +1,117 @@
+.modal {
+  display: none; 
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+  position: relative;
+  margin: 5% auto;
+  width: 90%;
+  max-width: 800px;
+  height: 80%;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.modal-content iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* Хрестик закриття */
+.close {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 30px;
+  font-weight: bold;
+  cursor: pointer;
+}
+body.dark-theme {
+  background-color: #121212;
+  color: white;
+}
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #fff8f0;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #ff7043;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px;
+}
+
+.dish {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  width: 280px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.dish:hover {
+  transform: scale(1.05);
+}
+
+.dish img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.dish h2 {
+  color: #ff7043;
+  margin: 15px 0 5px;
+}
+
+.description {
+  padding: 0 15px;
+  font-size: 15px;
+  color: #555;
+}
+
+button {
+  background: #ff7043;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  margin: 15px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #ff5722;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #ff7043;
+  color: white;
+}
